@@ -8,7 +8,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        transform.Translate(Vector2.right * hInput * moveSpeed * Time.deltaTime);
+        //transform.Translate(Vector2.right * hInput * moveSpeed * Time.deltaTime);
     }
 
     public void MoveLeft()

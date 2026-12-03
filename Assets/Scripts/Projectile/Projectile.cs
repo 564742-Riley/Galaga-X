@@ -26,7 +26,7 @@ public class Projectile : MonoBehaviour
         {
             Instantiate(ExplosionPrefab, transform.position, Quaternion.identity);
             GameObject points = Instantiate(PointPrefab, transform.position, Quaternion.identity);
-            Destroy(points, 1f);
+            Destroy(points, 0.5f);
             Destroy(collision.gameObject);
             pointManager.Updatescore(100);
             Destroy(gameObject);
